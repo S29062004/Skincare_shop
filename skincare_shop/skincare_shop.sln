@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# SQL Server Management Studio Version 21
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "skincare_shop", "skincare_shop\skincare_shop.ssmssqlproj", "{E8749EE1-8CED-D393-6EF9-87677AF71462}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|Default = Default|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8749EE1-8CED-D393-6EF9-87677AF71462}.Default|Default.ActiveCfg = Default
+		{57B72FD5-F3D9-4A71-BA64-A4F78F4A88BB}.Default|Default.ActiveCfg = Default
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9081D5AD-6A8A-40DD-9E3F-6C2F435CC96A}
+	EndGlobalSection
+EndGlobal
